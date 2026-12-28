@@ -4,13 +4,6 @@ An enterprise-grade console application built in Python using core **Object-Orie
 
 ---
 
-## 🌟 About the Developer
-
-*   **Age/Class:** 16 Years Old (Class 10th) 🎯
-*   **Future Goal:** B.Tech in Artificial Intelligence and Machine Learning (AI-ML).
-*   **Milestone:** Successfully completed the **100 Days of Code** challenge!
-*   **Current Focus:** Learning Data Structures & Algorithms (DSA) and data science libraries like **NumPy** and **Pandas**.
-
 ---
 
 ## ✨ Key Features
